@@ -1,0 +1,16 @@
+class Profile:
+    Name = str("Ickey Velasco");
+    place = str("Floridablanca");
+    age = str("19");
+    color = str("black");
+    print("My Name is " + Name + ". I am " + age + " year old from " + place + "and my favorite color is " + color + ".")
+class Profile:
+    name = input("Enter your name: ");
+    place = input("Enter your place: ");
+    age = input("Enter your age: ");
+    color = input("Enter your color: ");
+    print = input("My Name is " + name + ". I am " + age + " year old from " + place + "and my favorite color is " + color + ".")
+name = str ("ickey velasco")
+weight =int ("95")
+happy = bool ("true");
+measurement = float ("35.5");
